@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>إدارة المتدربين - نسخة برمجية نقية</title>
+</head>
+
+<body>
+
+    <h2>قائمة المتدربين الحالية</h2>
+
+    <ul id="students-list">
+        <li id="student-1">أحمد خالد - دورة React</li>
+        <li id="student-2">سارة محمد - دورة Next.js</li>
+    </ul>
+
+    <hr>
+    <h3>لوحة التحكم بالـ DOM</h3>
+
+    <button onclick="addStudent()">1 & 2: إضافة طالب (Create & Append)</button>
+    <br><br>
+    <button onclick="addPriorityStudent()">3: طالب VIP (InsertBefore)</button>
+    <br><br>
+    <button onclick="removeLastStudent()">4: حذف الأخير (Remove)</button>
+    <br><br>
+    <button onclick="replaceStudent()">5: استبدال الطالب الأول (ReplaceWith)</button>
+    <br><br>
+    <button onclick="cloneList()">6: نسخ القائمة (CloneNode)</button>
+
+    <hr>
+    <h3>النسخ المكررة ستظهر هنا:</h3>
+    <div id="clones-container"></div>
+
+    <script src="main.js"></script>
+
+
+</body>
+
+</html>
